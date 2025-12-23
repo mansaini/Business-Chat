@@ -1,0 +1,5 @@
+{
+  "name": "Broadcast-to-Chat SaaS",
+  "description": "A real-time messaging tool for WordPress. Features a unique Broadcast-to-Direct architecture where admin blasts convert to 1:1 threads.",
+  "requestFramePermissions": []
+}
